@@ -1,0 +1,24 @@
+----- Event 1 Details -----
+Event Type: birthday
+Date: 12 December 2025
+Location: lahore dha
+Client Details:
+Name: ali khan
+Contact: 03123456678
+Preferences:
+  theme: royal blue
+  color: blue
+---------------------------------------
+
+----- Event 2 Details -----
+Event Type: wedding
+Date: 12 February 2026
+Location: islmabad
+Client Details:
+Name: sarah khan
+Contact: 03123456789
+Preferences:
+  theme: floral pink
+  color: pink
+---------------------------------------
+
